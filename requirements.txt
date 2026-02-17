@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+langchain-openai
+langgraph
+python-dotenv
+rich
+pydantic
+requests
+python-nmap
+semgrep
